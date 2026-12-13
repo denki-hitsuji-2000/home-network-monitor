@@ -42,6 +42,7 @@ scripts/
   LanScan.ps1
   NmapScan.ps1
   Convert_NmapXml.ps1
+  Merge_LanScan_Nmap.ps1
 
 config/
   settings.json
