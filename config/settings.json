@@ -18,6 +18,9 @@
       "XmlDirectory": "data\\nmap\\xml",
       "RunLogDirectory": "logs\\nmap\\run",
       "JsonDirectory": "data\\nmap\\json"
+    },
+    "Merge": {
+      "OutputDirectory": "data\\merged"
     }
   },
   "Nmap": {
